@@ -6,6 +6,7 @@
 
 | 技能 | 做什么 |
 | --- | --- |
+| `fab-library` | 从 Windows 本机 Epic 缓存列出 Fab 资源包并导出 Excel CSV。 |
 | `steam-content-build` | 按项目里的 `steam-publish.json` 导出 Godot 预设，再用 Steam ContentBuilder 上传。上传后不切换玩家可见的版本。 |
 | `steam-store-assets` | 按 Steam 当前尺寸检查、制作和修改商店图、库图、社区图。不把图传到 Steamworks。 |
 
